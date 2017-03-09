@@ -1,5 +1,5 @@
 Welcome to the gui-1h2017-06 wiki!
-Проект: "PhotoCracker";
+<br>Проект: "PhotoCracker";
 
 Список участников:<br>
 Васильев Александр<br>
